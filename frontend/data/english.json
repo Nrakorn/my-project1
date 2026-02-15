@@ -1,0 +1,1042 @@
+[
+    {
+        "question": "Choose the synonym of 'Significant':",
+        "options": [
+            "Trivial",
+            "Important",
+            "Small",
+            "Useless"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Significant means having a great or important effect.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "What is the opposite of 'Increase'?",
+        "options": [
+            "Raise",
+            "Expand",
+            "Decrease",
+            "Boost"
+        ],
+        "answer": 3,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Increase means to make bigger; decrease means to make smaller.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Which word means 'to give up a job or position'?",
+        "options": [
+            "Resign",
+            "Apply",
+            "Promote",
+            "Hire"
+        ],
+        "answer": 1,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "To resign is to voluntarily leave a job.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Please ______ the document before you sign it.",
+        "options": [
+            "Ignore",
+            "Review",
+            "Destroy",
+            "Forget"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Review means to examine or assess something.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "The manager gave a clear ______ on how to complete the task.",
+        "options": [
+            "Instruction",
+            "Problem",
+            "Confusion",
+            "Secret"
+        ],
+        "answer": 1,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Instructions provide information on how to do something.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Choose the correct spelling:",
+        "options": [
+            "Accomodation",
+            "Accommodation",
+            "Acommodation",
+            "Accomodasion"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Accommodation is the correct spelling (double c, double m).",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A person who works with you is called a ______.",
+        "options": [
+            "Stranger",
+            "Neighbor",
+            "Colleague",
+            "Enemy"
+        ],
+        "answer": 3,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Colleague is a person one works with in a profession or business.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "The meeting has been ______ until next Tuesday.",
+        "options": [
+            "Cancelled",
+            "Postponed",
+            "Started",
+            "Finished"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Postpone means to cause or arrange for something to take place at a time later than that first scheduled.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "I am writing to ______ about the job vacancy.",
+        "options": [
+            "Answer",
+            "Inquire",
+            "Explain",
+            "Reply"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Inquire means to ask for information.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "That old building is very ______, it was built 200 years ago.",
+        "options": [
+            "Modern",
+            "Ancient",
+            "New",
+            "Fresh"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Ancient means very old.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "You should be ______ when you drive at night.",
+        "options": [
+            "Careless",
+            "Cautious",
+            "Angry",
+            "Sleepy"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Cautious means avoiding potential problems or dangers.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Water ______ at 100 degrees Celsius.",
+        "options": [
+            "Freezes",
+            "Melts",
+            "Boils",
+            "Flows"
+        ],
+        "answer": 3,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Boil is the phase transition from liquid to gas.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Can you ______ me $10? I forgot my wallet.",
+        "options": [
+            "Borrow",
+            "Lend",
+            "Buy",
+            "Sell"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Lend means to give something to someone for a short time.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "The weather ______ says it will rain today.",
+        "options": [
+            "Report",
+            "Forecast",
+            "History",
+            "News"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Forecast is a prediction of future events, especially weather.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "She is very ______, she always helps others.",
+        "options": [
+            "Selfish",
+            "Generous",
+            "Mean",
+            "Lazy"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Generous means showing a readiness to give more of something than is strictly necessary.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "My car ______ down on the way to work.",
+        "options": [
+            "Broke",
+            "Fixed",
+            "Started",
+            "Cleaned"
+        ],
+        "answer": 1,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Break down means to stop working (for a machine or vehicle).",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "He is ______ for his hard work.",
+        "options": [
+            "Famous",
+            "Unknown",
+            "Poor",
+            "Sad"
+        ],
+        "answer": 1,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Famous means known about by many people.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "I need to ______ an appointment with the doctor.",
+        "options": [
+            "Do",
+            "Make",
+            "Get",
+            "Take"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "You 'make' an appointment.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "The soup is too ______, please add some sugar.",
+        "options": [
+            "Sweet",
+            "Salty",
+            "Bitter",
+            "Hot"
+        ],
+        "answer": 2,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Salty means tasting of salt.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "What is the ______ of this box? It's very heavy.",
+        "options": [
+            "Width",
+            "Height",
+            "Weight",
+            "Length"
+        ],
+        "answer": 3,
+        "category": "คำศัพท์ภาษาอังกฤษ",
+        "explanation": "Weight describes how heavy something is.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "She ______ to school every day.",
+        "options": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+        ],
+        "answer": 2,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Present simple for daily routine (She/He/It + verb-s).",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "They ______ football at the moment.",
+        "options": [
+            "play",
+            "plays",
+            "are playing",
+            "played"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Present continuous for actions happening now.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "I ______ my homework yet.",
+        "options": [
+            "didn't finish",
+            "hasn't finished",
+            "haven't finished",
+            "don't finish"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Present perfect with 'yet' for negative sentences.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "If I ______ you, I would tell the truth.",
+        "options": [
+            "am",
+            "is",
+            "was",
+            "were"
+        ],
+        "answer": 4,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Second conditional (imaginary situation): If + subject + were.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "This is the ______ book I have ever read.",
+        "options": [
+            "good",
+            "better",
+            "best",
+            "most good"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Superlative form of 'good' is 'best'.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "He is interested ______ learning Thai.",
+        "options": [
+            "in",
+            "on",
+            "at",
+            "for"
+        ],
+        "answer": 1,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "The preposition used with 'interested' is 'in'.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "There isn't ______ milk in the fridge.",
+        "options": [
+            "any",
+            "some",
+            "a",
+            "many"
+        ],
+        "answer": 1,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Use 'any' for negative sentences and questions with uncountable nouns.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "______ you like a cup of tea?",
+        "options": [
+            "Do",
+            "Will",
+            "Would",
+            "Can"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "'Would you like' is a polite way to offer something.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "She has been working here ______ 2010.",
+        "options": [
+            "for",
+            "since",
+            "during",
+            "ago"
+        ],
+        "answer": 2,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "'Since' is used for a specific point in time.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "The window ______ by the boy yesterday.",
+        "options": [
+            "break",
+            "broke",
+            "was broken",
+            "is breaking"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Passive voice: was/were + past participle (V3).",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "My brother is ______ than me.",
+        "options": [
+            "tall",
+            "taller",
+            "tallest",
+            "more tall"
+        ],
+        "answer": 2,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Comparative form: adjective-er + than.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "You ______ wear a helmet when you ride a motorcycle.",
+        "options": [
+            "must",
+            "might",
+            "could",
+            "may"
+        ],
+        "answer": 1,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "'Must' expresses strong obligation or necessity.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "I ______ to London twice in my life.",
+        "options": [
+            "went",
+            "have been",
+            "go",
+            "was going"
+        ],
+        "answer": 2,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Present perfect for life experiences.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "While she ______ dinner, the phone rang.",
+        "options": [
+            "cook",
+            "cooks",
+            "was cooking",
+            "cooked"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Past continuous for a long action interrupted by a shorter action (past simple).",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "She doesn't like coffee, ______?",
+        "options": [
+            "does she",
+            "doesn't she",
+            "is she",
+            "has she"
+        ],
+        "answer": 1,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Question tag: negative sentence + positive tag.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Can you tell me where ______?",
+        "options": [
+            "is the bank",
+            "the bank is",
+            "be the bank",
+            "bank are"
+        ],
+        "answer": 2,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Embedded question: word order is subject + verb.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "He spoke ______ so that everyone could understand.",
+        "options": [
+            "slow",
+            "slowly",
+            "slower",
+            "slowest"
+        ],
+        "answer": 2,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Adverb 'slowly' modifies the verb 'spoke'.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "I'll see you ______ Monday morning.",
+        "options": [
+            "in",
+            "at",
+            "on",
+            "by"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Use 'on' for specific days of the week.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "The pizza ______ by the time we arrived.",
+        "options": [
+            "delivery",
+            "delivered",
+            "had been delivered",
+            "is delivery"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "Past perfect passive: had + been + V3.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "I don't mind ______ for a few minutes.",
+        "options": [
+            "wait",
+            "to wait",
+            "waiting",
+            "waited"
+        ],
+        "answer": 3,
+        "category": "ไวยากรณ์ภาษาอังกฤษ",
+        "explanation": "The verb 'mind' is followed by a gerund (verb-ing).",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Tom works as a chef in a famous restaurant. He starts his day at 9 AM and finishes at 11 PM. He loves cooking Italian food.' Question: What is Tom's job?",
+        "options": [
+            "Doctor",
+            "Teacher",
+            "Chef",
+            "Driver"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage states Tom works as a chef.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'The library is located next to the park. It is open from Monday to Saturday.' Question: Where is the library?",
+        "options": [
+            "Inside the park",
+            "Next to the park",
+            "Behind the park",
+            "Far from the park"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says it is located next to the park.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Sarah bought a new dress for the party. The dress is blue and it was very expensive.' Question: What color is the dress?",
+        "options": [
+            "Red",
+            "Blue",
+            "Green",
+            "Yellow"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says the dress is blue.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'It was a sunny day, so we decided to go to the beach. We played volleyball and swam in the ocean.' Question: Why did they go to the beach?",
+        "options": [
+            "It was raining",
+            "It was a sunny day",
+            "They were bored",
+            "It was cold"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says they went because it was a sunny day.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'John has two dogs and three cats. He takes his dogs for a walk every morning.' Question: How many pets does John have in total?",
+        "options": [
+            "Two",
+            "Three",
+            "Five",
+            "Six"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "Two dogs + three cats = five pets.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'The meeting was very long. It started at 1 PM and didn't end until 5 PM.' Question: How many hours did the meeting last?",
+        "options": [
+            "1 hour",
+            "2 hours",
+            "4 hours",
+            "5 hours"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "From 1 PM to 5 PM is 4 hours.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Bangkok is the capital city of Thailand. It is famous for its beautiful temples and street food.' Question: What is Bangkok famous for?",
+        "options": [
+            "Snowy mountains",
+            "Temples and street food",
+            "Cold weather",
+            "Large forests"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage mentions temples and street food.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'I forgot my umbrella at home. Unfortunately, it started to rain when I was walking to the station.' Question: What did the person forget?",
+        "options": [
+            "Wallet",
+            "Keys",
+            "Umbrella",
+            "Bag"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says 'I forgot my umbrella'.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'My sister is a nurse. She works at a large hospital in the city center.' Question: Where does the sister work?",
+        "options": [
+            "In a school",
+            "In a hospital",
+            "In an office",
+            "In a shop"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says she works at a large hospital.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'The film starts at 7:30 PM. We should arrive at the cinema 15 minutes early.' Question: What time should they arrive at the cinema?",
+        "options": [
+            "7:00 PM",
+            "7:15 PM",
+            "7:30 PM",
+            "7:45 PM"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "15 minutes before 7:30 PM is 7:15 PM.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Coffee is popular all over the world. Many people drink it in the morning to feel more energetic.' Question: When do many people drink coffee?",
+        "options": [
+            "In the morning",
+            "At night",
+            "Before sleeping",
+            "Only on weekends"
+        ],
+        "answer": 1,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says many people drink it in the morning.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'The elephant is the largest land animal. It has a long trunk and large ears.' Question: Which animal is the largest land animal?",
+        "options": [
+            "Lion",
+            "Tiger",
+            "Elephant",
+            "Giraffe"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage identifies the elephant.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Mr. Smith is a science teacher. He has been teaching for over 20 years.' Question: What subject does Mr. Smith teach?",
+        "options": [
+            "Math",
+            "English",
+            "Science",
+            "History"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says he is a science teacher.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'The plane was delayed due to bad weather. We had to wait for three hours at the airport.' Question: Why was the plane delayed?",
+        "options": [
+            "Technical problem",
+            "Bad weather",
+            "Pilot was late",
+            "Too many passengers"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says 'due to bad weather'.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Healthy food is important for our body. We should eat more fruits and vegetables.' Question: What should we eat more of?",
+        "options": [
+            "Fast food",
+            "Candy",
+            "Fruits and vegetables",
+            "Soda"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage suggests eating more fruits and vegetables.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Mount Everest is the highest mountain in the world. Many climbers try to reach its summit every year.' Question: What is true about Mount Everest?",
+        "options": [
+            "It is the smallest mountain",
+            "It is in Africa",
+            "It is the highest mountain",
+            "It is easy to climb"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage states it is the highest mountain in the world.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'The internet has changed the way we communicate. We can now send messages instantly to anyone.' Question: How has the internet changed communication?",
+        "options": [
+            "It made it slower",
+            "It made it more expensive",
+            "It allows instant messaging",
+            "It stopped people from talking"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says we can send messages instantly.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Recycling helps protect the environment. We can recycle paper, plastic, and glass.' Question: What materials can be recycled according to the text?",
+        "options": [
+            "Only paper",
+            "Paper, plastic, and glass",
+            "Food waste",
+            "Nothing"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage lists paper, plastic, and glass.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Reading books is a great way to learn new things. It also helps improve your vocabulary.' Question: What is one benefit of reading books?",
+        "options": [
+            "It makes you tired",
+            "It improves your vocabulary",
+            "It is a waste of time",
+            "It is expensive"
+        ],
+        "answer": 2,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage mentions it helps improve vocabulary.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "Passage: 'Spring is the season when flowers start to bloom. The weather becomes warmer and the days get longer.' Question: What happens in Spring?",
+        "options": [
+            "Leaves fall from trees",
+            "It snows a lot",
+            "Flowers start to bloom",
+            "The days get shorter"
+        ],
+        "answer": 3,
+        "category": "การอ่านภาษาอังกฤษ",
+        "explanation": "The passage says flowers start to bloom in Spring.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'How are you today?' B: '______'",
+        "options": [
+            "I'm 20 years old.",
+            "I'm fine, thank you.",
+            "I'm a student.",
+            "I'm from Thailand."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "'I'm fine, thank you' is a standard response to 'How are you?'",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Nice to meet you.' B: '______'",
+        "options": [
+            "Me either.",
+            "Nice to meet you too.",
+            "You're welcome.",
+            "Good luck."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Standard polite response.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Could you help me with this bag?' B: '______'",
+        "options": [
+            "Yes, please.",
+            "Of course!",
+            "No, I don't.",
+            "Thank you."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "'Of course!' shows willingness to help.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'What time is it?' B: '______'",
+        "options": [
+            "It's Monday.",
+            "It's 10 o'clock.",
+            "It's cold.",
+            "It's far."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response specifies time.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Thank you very much.' B: '______'",
+        "options": [
+            "Never mind.",
+            "You're welcome.",
+            "Please.",
+            "Sorry."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "'You're welcome' is the standard response to thanks.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'I'm sorry I'm late.' B: '______'",
+        "options": [
+            "Don't worry about it.",
+            "You're right.",
+            "Happy birthday!",
+            "Goodbye."
+        ],
+        "answer": 1,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "'Don't worry about it' is a common way to accept an apology.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Where is the nearest bank?' B: '______'",
+        "options": [
+            "It's open.",
+            "It's just around the corner.",
+            "I like banks.",
+            "Money is good."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response gives directions.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Would you like some coffee?' B: '______'",
+        "options": [
+            "Yes, I do.",
+            "Yes, please.",
+            "No, it isn't.",
+            "I am sorry."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "'Yes, please' is a polite way to accept an offer.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'What do you do for a living?' B: '______'",
+        "options": [
+            "I am doing well.",
+            "I am a teacher.",
+            "I live in Bangkok.",
+            "I am eating."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "The question asks about someone's job.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'How much is this shirt?' B: '______'",
+        "options": [
+            "It's red.",
+            "It's large.",
+            "It's 500 baht.",
+            "It's beautiful."
+        ],
+        "answer": 3,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response specifies the price.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'I've passed my driving test!' B: '______'",
+        "options": [
+            "Too bad.",
+            "Congratulations!",
+            "Pardon?",
+            "Help me."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Congratulations is used to praise someone's achievement.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'What's the weather like?' B: '______'",
+        "options": [
+            "I'm happy.",
+            "It's rainy.",
+            "I like pizza.",
+            "It's a cat."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response describes the weather.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Can I try this on?' B: '______'",
+        "options": [
+            "Yes, the fitting room is over there.",
+            "No, you don't.",
+            "It's too big.",
+            "Thank you."
+        ],
+        "answer": 1,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response gives permission and direction.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Have a nice weekend!' B: '______'",
+        "options": [
+            "You too!",
+            "Really?",
+            "Why not?",
+            "No problem."
+        ],
+        "answer": 1,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "'You too' is a standard response to a well-wish.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'What are you doing tonight?' B: '______'",
+        "options": [
+            "I went to the cinema.",
+            "I'm going to stay at home.",
+            "I was busy.",
+            "I work every day."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response describes a future plan.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Pardon me, I didn't catch that.' B: '______'",
+        "options": [
+            "That's okay.",
+            "Let me repeat it.",
+            "I'm sorry.",
+            "Goodbye."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response offers to repeat the information.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Do you mind if I sit here?' B: '______'",
+        "options": [
+            "No, not at all. Please do.",
+            "Yes, I am.",
+            "It's a chair.",
+            "No, I don't like it."
+        ],
+        "answer": 1,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "'No, not at all' means the person does NOT mind, allowing the other to sit.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'What is your hobby?' B: '______'",
+        "options": [
+            "I am 25.",
+            "I like playing guitar.",
+            "I am tall.",
+            "I am a doctor."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response describes an interest/hobby.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'How do you get to work?' B: '______'",
+        "options": [
+            "I work hard.",
+            "I go by bus.",
+            "It's 8 o'clock.",
+            "I like my job."
+        ],
+        "answer": 2,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "Response specifies the mode of transport.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    },
+    {
+        "question": "A: 'Good luck with your exam!' B: '______'",
+        "options": [
+            "Thank you!",
+            "Me neither.",
+            "I'm sorry.",
+            "You're welcome."
+        ],
+        "answer": 1,
+        "category": "บทสนทนาภาษาอังกฤษ",
+        "explanation": "'Thank you' is the standard response to a wish for good luck.",
+        "hint": "ลองอ่านโจทย์ให้ละเอียดและคิดตามหลักเหตุผลครับ"
+    }
+]
